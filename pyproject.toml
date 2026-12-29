@@ -1,0 +1,12 @@
+[project]
+name = "supportdesk-ai"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["langgraph>=0.2", "langchain-groq>=0.2", "streamlit>=1.35", "fastapi>=0.110",
+  "uvicorn>=0.29", "tavily-python>=0.5", "python-dotenv>=1.0"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
